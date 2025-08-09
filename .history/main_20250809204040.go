@@ -1,0 +1,15 @@
+package main
+
+import(
+	"fmt"
+	"log"
+	"encodeing/json"
+	"net/http"
+	"github.com/gorilla/mux"
+	"math/rand"
+	"strconv"
+	
+)
+type Movie struct {
+	ID string `json`
+}
